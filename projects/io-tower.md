@@ -134,6 +134,10 @@ answers right there in the thread. No new app to learn: the team lives where you
   made in a partner team's own colors and fonts, a neon look in the partner's colors, and two more show themes, a
   slow starfield with the odd shooting star that shifts as you move, and a sci-fi heads-up display with a turning
   reactor ring.
+- **Theme packs:** IO Tower comes with the everyday looks (light, dark, true black, follow your device). Every other
+  look is a pack you add on purpose, so a team only carries the looks it wants and a page stays light. Take a pack
+  away and anyone using it simply goes back to light or dark. Next: packs made for one team, and packs people make
+  and share themselves.
 
   ![A sample project board on the starfield show theme](../assets/io-tower/theme-starfield.png)
 
