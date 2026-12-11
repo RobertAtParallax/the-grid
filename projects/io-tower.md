@@ -121,6 +121,10 @@ answers right there in the thread. No new app to learn: the team lives where you
 - **Your skills and playbooks are on the shelf too.** Every skill and standing instruction the team runs on is
   mirrored onto the shelf each night as its own read-only entry, whole, with tags and its owning agent, so the way the
   team works is never hidden in a folder.
+- **Two shelves: what you run, and what you keep.** 🧠 Internal holds what the team actually runs every day. 📚 General
+  holds the prompts worth keeping but not worth loading: a find from a newsletter, an art or video style, a holiday
+  idea you will use once a year. Each one says how often it gets used, and a General prompt can be flagged as worth
+  making part of the team's own stack one day.
 - **Safe by default.** Everyone can read; only the team and the owner can add or edit. A prompt that carries a key, a
   password or a token is refused before it is saved. One add-on, and it runs the same on every Odoo a team keeps.
 
