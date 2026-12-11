@@ -112,6 +112,18 @@ answers right there in the thread. No new app to learn: the team lives where you
 
 ![A private card in My Library with its Make public button](../assets/io-tower/learning-library-my-library-light.png)
 
+**▌ 📚 Prompt Library: every great prompt, one shelf, one tap**
+- **Keep the prompts that work.** Any prompt you or the team would hate to lose goes on one shelf in Odoo, with what
+  it is for, who uses it and how well it worked. Tags and a search box find it again in seconds.
+- **Reads like a page, copies in one tap.** Headings, lists, tables and code show as a clean page, not a wall of
+  text. Copy puts the whole prompt on your clipboard; **Send** drops it on an agent, a chat or a card, with a link
+  back to the shelf.
+- **Your skills and playbooks are on the shelf too.** Every skill and standing instruction the team runs on is
+  mirrored onto the shelf each night as its own read-only entry, whole, with tags and its owning agent, so the way the
+  team works is never hidden in a folder.
+- **Safe by default.** Everyone can read; only the team and the owner can add or edit. A prompt that carries a key, a
+  password or a token is refused before it is saved. One add-on, and it runs the same on every Odoo a team keeps.
+
 **▌ 🔊 Listen to any message**
 - Press play on any message, on any card or chat, and hear it read in a natural voice made on your own server.
   Skip back or ahead 5 seconds, pause, change the speed or pick another voice.
