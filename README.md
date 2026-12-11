@@ -206,6 +206,7 @@ USER ── browse ▶ │       DATADISK       │ ── open · edit · conve
 | DataDisk | `RobertAtParallax/datadisk` | private |
 | Uplink | `RobertAtParallax/uplink` | private |
 | Knowledge Graph | `RobertAtParallax/knowledge-graph` | private |
+| Prompt Library | `RobertAtParallax/prompt-library` | private |
 
 `projects/` holds a showcase page for each program, so the whole Grid can be read in one place. The programs
 themselves, their code and their docs are private.

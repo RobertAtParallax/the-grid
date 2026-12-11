@@ -128,6 +128,10 @@ answers right there in the thread. No new app to learn: the team lives where you
 - **Safe by default.** Everyone can read; only the team and the owner can add or edit. A prompt that carries a key, a
   password or a token is refused before it is saved. One add-on, and it runs the same on every Odoo a team keeps.
 
+![The General shelf: prompts with how often, a seasonal one and one flagged for the stack](../assets/io-tower/prompt-library-light.png)
+
+![One prompt read as a page, with Send and Copy the text](../assets/io-tower/prompt-library-page-light.png)
+
 **▌ 🔊 Listen to any message**
 - Press play on any message, on any card or chat, and hear it read in a natural voice made on your own server.
   Skip back or ahead 5 seconds, pause, change the speed or pick another voice.
