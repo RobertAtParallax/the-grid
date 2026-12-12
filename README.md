@@ -55,7 +55,7 @@ New programs join the Grid only if they keep that promise.
 | **[Knowledge Graph](projects/knowledge-graph.md)** | the map | v0.1.0 | Every file in your share as one map: look at it flat, circle it in 3D, or fly through it in first person. |
 | **Bit** | a classifier | coming soon | |
 
-> **Sister suite: [The Studio](https://github.com/RobertAtParallax/the-studio).** Teleprompter, Video Studio and
+> **Sister suite: [The Studio](https://github.com/RobertFromTechEase/the-studio).** Teleprompter, Video Studio and
 > Routines: the creative and planning programs that run next to the Grid inside Odoo. Same rule: useful alone,
 > better together.
 
@@ -198,15 +198,15 @@ USER ── browse ▶ │       DATADISK       │ ── open · edit · conve
 
 | Program | Repository | Visibility |
 |---|---|---|
-| The Grid | `RobertAtParallax/the-grid` (this repo) | public (this showcase) |
-| The Studio | `RobertAtParallax/the-studio` | public (its showcase) |
+| The Grid | `RobertFromTechEase/the-grid` (this repo) | public (this showcase) |
+| The Studio | `RobertFromTechEase/the-studio` | public (its showcase) |
 | PAF | `RobertAtParallax/parallax-agent-framework` | private |
-| IO Tower | `RobertAtParallax/io-tower` | private |
-| Quorra | `RobertAtParallax/quorra` | private |
-| DataDisk | `RobertAtParallax/datadisk` | private |
-| Uplink | `RobertAtParallax/uplink` | private |
-| Knowledge Graph | `RobertAtParallax/knowledge-graph` | private |
-| Prompt Library | `RobertAtParallax/prompt-library` | private |
+| IO Tower | `RobertFromTechEase/io-tower` | private |
+| Quorra | `RobertFromTechEase/quorra` | private |
+| DataDisk | `RobertFromTechEase/datadisk` | private |
+| Uplink | `RobertFromTechEase/uplink` | private |
+| Knowledge Graph | `RobertFromTechEase/knowledge-graph` | private |
+| Prompt Library | `RobertFromTechEase/prompt-library` | private |
 
 `projects/` holds a showcase page for each program, so the whole Grid can be read in one place. The programs
 themselves, their code and their docs are private.
