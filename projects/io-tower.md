@@ -225,8 +225,12 @@ Site Watch grew into Net Watch: the same board of websites, plus the servers the
 - **⚡ Live view:** open any server and watch it breathe, redrawn every two seconds: every CPU core, memory, disk,
   network in and out, the busiest programs and every container. It switches itself off when you leave, so it costs
   nothing when nobody is looking.
+- **🚦 Live traffic log:** the live view opens with who is reaching the server right now, newest on top, each line
+  clearly marked: 👤 a person visiting, 🚨 someone scanning for weak spots, 🔐 someone trying to log in to the server,
+  🔑 a sign-in from outside, 🤖 search engines and bots, and a 🛡️ blocked badge when the address is already shut out.
+  Tap a kind to show or hide it, pick a site, search an address or page, or hold the list still while you read.
 
-![The live view of one server](../assets/net-watch/live-light.png)
+![The live view of one server, opening with its traffic log](../assets/net-watch/live-light.png)
 
 - **📈 Who is visiting:** every site keeps its own traffic page that fills itself in every hour: visits, different
   visitors, the pages people open most and where they came from (Google, Facebook, typed in), plus how many
