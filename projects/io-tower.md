@@ -234,9 +234,10 @@ Site Watch grew into Net Watch: the same board of websites, plus the servers the
 
 - **📈 Who is visiting:** every site keeps its own traffic page that fills itself in every hour: visits, different
   visitors, the pages people open most and where they came from (Google, Facebook, typed in), plus how many
-  addresses tried to break in. Only the day totals are kept, never a visitor's address.
+  addresses tried to break in, drawn as a line chart you can switch to bars. Only the day totals are kept, never a
+  visitor's address.
 
-![A site's traffic, day by day](../assets/net-watch/traffic-light.png)
+![A site's traffic, day by day, as a line chart](../assets/net-watch/traffic-light.png)
 
 - **A fix log you can trust:** every fix, by a person, a teammate or by itself, is one line with who, what and when.
 
